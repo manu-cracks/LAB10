@@ -1,5 +1,3 @@
----
-
 # ⚡ Laboratorio 10 - Pruebas de Rendimiento y Carga con k6
 ## Simulación de Concurrencia y Resistencia de APIs en la Nube
 
@@ -16,22 +14,22 @@ A diferencia de las pruebas funcionales tradicionales, en este laboratorio evalu
 
 1. **Load Test (Prueba de Carga Estándar):**
    * **Objetivo:** Verificar que el sistema opera de manera óptima bajo condiciones normales de tráfico.
-   * **Simulación:** 10 usuarios virtuales (VUs) concurrentes durante 30 segundos sobre el endpoint `GET /api/airports` de Airport Gap.
-   * **Hallazgo clave:** Identificación de políticas de seguridad activas de *Rate Limiting* (`HTTP 429 Too Many Requests`) al saturar el canal público.
+   * [cite_start]**Simulación:** 10 usuarios virtuales (VUs) concurrentes durante 30 segundos sobre el endpoint `GET /api/airports` de Airport Gap[cite: 148, 164].
+   * [cite_start]**Hallazgo clave:** Identificación de políticas de seguridad activas de *Rate Limiting* (`HTTP 429 Too Many Requests`) al saturar el canal público[cite: 204, 263, 264].
 
 2. **Stress Test (Prueba de Estrés Incremental):**
-   * **Objetivo:** Hallar el punto de ruptura o degradación del servidor bajo presión extrema.
-   * **Simulación:** Escalado gradual de 0 a 50 usuarios virtuales en fases (*stages*) continuas sobre la API de Airport Gap.
+   * [cite_start]**Objetivo:** Hallar el punto de ruptura o degradación del servidor bajo presión extrema[cite: 131, 270].
+   * [cite_start]**Simulación:** Escalado gradual de 0 a 50 usuarios virtuales en fases (*stages*) continuas sobre la API de Airport Gap[cite: 131, 267].
 
 3. **Spike Test (Prueba de Pico Súbito):**
-   * **Objetivo:** Evaluar la resiliencia y el autoescalado ante incrementos masivos e instantáneos de tráfico.
-   * **Simulación:** Inyección abrupta de 0 a 100 usuarios virtuales en solo 5 segundos sobre el endpoint de reservas de Restful-Booker.
+   * [cite_start]**Objetivo:** Evaluar la resiliencia y el autoescalado ante incrementos masivos e instantáneos de tráfico[cite: 131, 304].
+   * [cite_start]**Simulación:** Inyección abrupta de 0 a 100 usuarios virtuales en solo 5 segundos sobre el endpoint de reservas de Restful-Booker[cite: 307, 313, 325].
 
 ---
 
 ### 🛠️ Comandos Rápidos de Ejecución (Local)
 
-Si tienes **k6** instalado en tu sistema, puedes reproducir las pruebas locales ejecutando:
+[cite_start]Si tienes **k6** instalado en tu sistema [cite: 144][cite_start], puedes reproducir las pruebas locales ejecutando[cite: 340, 341, 342]:
 
 ```bash
 # Ejecutar y exportar la Prueba de Carga
